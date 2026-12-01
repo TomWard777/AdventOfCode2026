@@ -7,7 +7,7 @@ public static class FileParser
         var path = GetFilePath(fileName);
         return File.ReadAllText(path);
     }
-    public static IEnumerable<string> ReadInputFromFile(string fileName)
+    public static IEnumerable<string> ReadEnumerableFromFile(string fileName)
     {
         var path = GetFilePath(fileName);
         return File.ReadLines(path);

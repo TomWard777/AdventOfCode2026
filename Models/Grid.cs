@@ -10,6 +10,7 @@ public class Grid //: IEnumerable<IEnumerable<T>>
 
     public Grid(string multipleLineInput)
     {
+        // TODO [TW] Essentially we are constructing from enumerable.
         var allLines = multipleLineInput.Split("\n\r".ToCharArray(), StringSplitOptions.RemoveEmptyEntries);
 
         _yMax = allLines.Count() - 1;

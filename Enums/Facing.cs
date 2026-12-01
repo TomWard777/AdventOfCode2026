@@ -1,4 +1,3 @@
-
 namespace AdventOfCode2026;
 
 public enum Facing
