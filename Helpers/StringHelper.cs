@@ -20,6 +20,8 @@ public static class StringHelper
         }
     }
 
+    public static int GetCharCount(string str, char ch) => str.Where(x => x == ch).Count();
+
     public static string[] CartesianPower(IEnumerable<string> arr, int n)
     {
         var result = new string[] { string.Empty };
