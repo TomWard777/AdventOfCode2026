@@ -19,6 +19,12 @@ public static class FileParser
         return new StreamReader(path);
     }
 
+    public static Grid ReadGridFromFile(string fileName)
+    {
+        var path = GetFilePath(fileName);
+        return new Grid(File.ReadLines(path));
+    }
+
     private static string GetFilePath(string fileName)
     {
         return Path.Combine(Directory.GetCurrentDirectory(), "PuzzleInput", fileName);
