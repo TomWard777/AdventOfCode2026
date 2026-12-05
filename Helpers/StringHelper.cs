@@ -46,4 +46,7 @@ public static class StringHelper
             }
         }
     }
+
+    public static string Repeat(string input, int numberOfRepetitions)
+        => string.Concat(Enumerable.Repeat(input, numberOfRepetitions));
 }

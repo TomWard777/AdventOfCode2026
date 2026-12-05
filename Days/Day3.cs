@@ -1,5 +1,3 @@
-using System.Security.Cryptography;
-
 namespace AdventOfCode2026;
 
 public class Day3
