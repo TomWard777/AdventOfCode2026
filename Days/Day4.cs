@@ -61,9 +61,6 @@ public class Day4
 
         var gaps = GetDistinctLetterGaps(pattern);
 
-        // foreach (var g in gaps)
-        //     Console.WriteLine(g);
-
         var periodGuess = colours.Length;
 
         do
