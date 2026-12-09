@@ -22,7 +22,6 @@ D is between E and B";
         var points = new List<Point>();
         var k = 0;
 
-    outerloop:
         while (true)
         {
             var instructionsToDelete = new List<string>();

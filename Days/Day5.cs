@@ -3,8 +3,8 @@ namespace AdventOfCode2026;
 public class Day5
 {
     // We always have [oct] and [bksp] too
-    private readonly string _test = "[9] [*9] [/2] [1->9]";
-    private readonly string _input = "[4] [*9] [6] [/2] [1->9] [*7] [0->9]";
+    // private readonly string _test = "[9] [*9] [/2] [1->9]";
+    // private readonly string _input = "[4] [*9] [6] [/2] [1->9] [*7] [0->9]";
 
     public void Run()
     {

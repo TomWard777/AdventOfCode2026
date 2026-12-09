@@ -2,13 +2,13 @@ namespace AdventOfCode2026;
 
 public class Day3
 {
-    private readonly string _test = @"#######
-#######
-#######
-#######
-#######
-#######
-#######";
+//     private readonly string _test = @"#######
+// #######
+// #######
+// #######
+// #######
+// #######
+// #######";
 
     public void Run()
     {

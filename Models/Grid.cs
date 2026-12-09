@@ -1,3 +1,5 @@
+using Microsoft.Extensions.Options;
+
 namespace AdventOfCode2026;
 
 public class Grid //: IEnumerable<IEnumerable<T>>
@@ -51,6 +53,10 @@ public class Grid //: IEnumerable<IEnumerable<T>>
     public int Width { get { return _xMax + 1; } }
     public int Height { get { return _yMax + 1; } }
     public char Value(int x, int y) => _array[x, y];
+    public void Set(int x, int y, char value) => _array[x,y] = value;
+    // {
+    //     _array[x,y] = value;
+    // }
 
     public void Print()
     {
