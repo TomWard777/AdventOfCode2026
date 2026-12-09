@@ -9,7 +9,7 @@ public class Program
         var timer = new Stopwatch();
         timer.Start();
 
-        var day = new Day7();
+        var day = new Day8();
 
         day.Run();
         timer.Stop();
