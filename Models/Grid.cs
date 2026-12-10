@@ -53,10 +53,24 @@ public class Grid //: IEnumerable<IEnumerable<T>>
     public int Width { get { return _xMax + 1; } }
     public int Height { get { return _yMax + 1; } }
     public char Value(int x, int y) => _array[x, y];
+    public char Value((int, int) p) => _array[p.Item1, p.Item2];
     public void Set(int x, int y, char value) => _array[x,y] = value;
-    // {
-    //     _array[x,y] = value;
-    // }
+    public void Set((int, int) p, char value) => _array[p.Item1, p.Item2] = value;
+
+    public List<(int, int)> Neighbours(int x, int y)
+    {
+        var list = new List<(int,int)>
+        {
+            (x+1,y),
+            (x-1,y),
+            (x,y+1),
+            (x,y-1),
+        };
+
+        return list
+        .Where(p => p.Item1 >= 0 && p.Item2 >= 0 && p.Item1 < Width && p.Item2 < Height)
+        .ToList();
+    }
 
     public void Print()
     {
